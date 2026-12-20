@@ -19,19 +19,19 @@
 
 ---
 
-### 👋 Hi, I'm Shrinjali
+### Hi, I'm Shrinjali
 
 I'm a second-year CSE student at **IEM Kolkata**. I build privacy-first systems: zero-knowledge credentials, on-chain protocols, and AI agents that can act on their own without anyone having to trust them blindly. Most weeks you'll find me in C, digging through printing-stack internals for **OpenPrinting**.
 
-- 🔬 **Research Intern** at ISI Kolkata · **AI/ML Research Intern** at ONGC (NL→SQL agents over well data)
-- 🧪 **Undergraduate researcher** at IEM Research Foundation, working on collusion-resistant ZK credentials ([CRCS](https://github.com/rue19/ZKP-CRCS))
-- 🏆 **Joint First Prize**, ISEA Hackathon 2026 (MeitY, at ISI Kolkata) · **Winner**, Ledger N3XT Bounty · **1st Solana track**, Hexafalls MLH
-- 📣 Social Media Lead @ GDG IEM · Treasurer @ IEM Toastmasters · Rise In Inner Circle
-- 💬 Ask me about: Compact/Midnight circuits, Groth16 & Circom, Soroban, CUPS raster internals, fuzzing
+- **Research Intern** at ISI Kolkata · **AI/ML Research Intern** at ONGC (NL→SQL agents over well data)
+- **Undergraduate researcher** at IEM Research Foundation, working on collusion-resistant ZK credentials ([CRCS](https://github.com/rue19/ZKP-CRCS))
+- **Joint First Prize**, ISEA Hackathon 2026 (MeitY, at ISI Kolkata) · **Winner**, Ledger N3XT Bounty · **1st Solana track**, Hexafalls MLH
+- Social Media Lead @ GDG IEM · Treasurer @ IEM Toastmasters · Rise In Inner Circle
+- Ask me about: Compact/Midnight circuits, Groth16 & Circom, Soroban, CUPS raster internals, fuzzing
 
 ---
 
-### 🖨️ Open source: OpenPrinting
+### Open source: OpenPrinting
 
 <table>
 <tr>
@@ -51,10 +51,10 @@ I'm a second-year CSE student at **IEM Kolkata**. I build privacy-first systems:
 
 **Elsewhere**
 
-- 🧩 [`zed-metacall`](https://github.com/rue19/zed-metacall): Zed extension for MetaCall's polyglot LSP (Rust, SHA-256-verified binary downloads)
-- 📜 accordproject: QuickJS sandbox, exact decimal arithmetic, and a determinism linter for `template-engine` (open)
-- 🔐 hyperledger/fabric-private-chaincode: re-enabled the confidential-escrow tests (open)
-- 🌱 22+ merged PRs during GSSoC & SSoC 2025, where I was also a GSSoC campus ambassador
+- [`zed-metacall`](https://github.com/rue19/zed-metacall): Zed extension for MetaCall's polyglot LSP (Rust, SHA-256-verified binary downloads)
+- accordproject: QuickJS sandbox, exact decimal arithmetic, and a determinism linter for `template-engine` (open)
+- hyperledger/fabric-private-chaincode: re-enabled the confidential-escrow tests (open)
+- 22+ merged PRs during GSSoC & SSoC 2025, where I was also a GSSoC campus ambassador
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3Arue19+is%3Amerged+-user%3Arue19">→ every merged PR</a>
 
@@ -64,20 +64,20 @@ I'm a second-year CSE student at **IEM Kolkata**. I build privacy-first systems:
 
 ---
 
-### 🚀 Featured work
+### Featured work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🕵️ [MuleNet](https://github.com/rue19/mulenet)
+#### [MuleNet](https://github.com/rue19/mulenet)
 Banks can prove *"≥ k institutions flagged this account as a mule"* without any of them learning who else flagged it. Uses a threshold OPRF (RFC 9497), anonymous Merkle-tree flags, and warrant-gated disclosure through 2-of-3 guardians.
 <br/><sub>`Midnight` `Compact` `TypeScript` `ZK`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 [KREDIT](https://github.com/rue19/KREDIT)
+#### [KREDIT](https://github.com/rue19/KREDIT)
 A privacy-preserving credit protocol for autonomous AI agents. ZK-proved behavioural claims turn into undercollateralised credit with hard on-chain spending limits. 15 circuits, 50 tests. ([EVM version](https://github.com/rue19/agentkredit): Circom + Groth16, 78 tests)
 <br/><sub>`Midnight` `Compact` `Circom` `Solidity`</sub>
 
@@ -86,14 +86,14 @@ A privacy-preserving credit protocol for autonomous AI agents. ZK-proved behavio
 <tr>
 <td width="50%" valign="top">
 
-#### 🪪 [CRCS](https://github.com/rue19/ZKP-CRCS) · 🥇 ISEA 2026
+#### [CRCS](https://github.com/rue19/ZKP-CRCS) · Joint 1st, ISEA 2026
 Collusion-resistant credentials: prove "over 18" or "income above X" to several verifiers, and even if they pool their transcripts they can't link you. Built with Groth16 over BN254, Poseidon commitments and (t,n) secret sharing.
 <br/><sub>`Circom` `Groth16` `Research`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 💧 [RAW$](https://github.com/rue19/raws-protocol) · [live](https://rawstellar.vercel.app)
+#### [RAW$](https://github.com/rue19/raws-protocol) · [live](https://rawstellar.vercel.app)
 A Stellar-native yield vault deployed on **mainnet**. Single-token deposits, auto-compounding keeper, and a *Net Effective Yield* metric (fees minus impermanent loss). 49/49 tests.
 <br/><sub>`Soroban` `Rust` `Next.js` `Fastify`</sub>
 
@@ -102,14 +102,14 @@ A Stellar-native yield vault deployed on **mainnet**. Single-token deposits, aut
 <tr>
 <td width="50%" valign="top">
 
-#### ⛽ [AetherDust](https://github.com/rue19/aetherdust)
+#### [AetherDust](https://github.com/rue19/aetherdust)
 Self-hostable gas sponsorship for Midnight DApps. Users with zero DUST can still transact, and the developer controls budget, policy and abuse limits. Includes an API, a policy engine, a dashboard and Docker deploys.
 <br/><sub>`TypeScript` `Midnight` `Drizzle` `Docker`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🛡️ [LedgerGuard](https://github.com/rue19/ledgerguard) · 🏆 Ledger N3XT
+#### [LedgerGuard](https://github.com/rue19/ledgerguard) · Winner, Ledger N3XT
 An AI treasury agent whose proposals go through a five-rule policy engine and are rendered as human-readable intents, then signed on a Ledger hardware wallet.
 <br/><sub>`Claude` `Ledger` `JavaScript`</sub>
 
@@ -134,7 +134,7 @@ An AI treasury agent whose proposals go through a five-rule policy engine and ar
 
 ---
 
-### 🛠️ Toolbox
+### Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,c,cpp,ts,js,python,java,solidity&theme=dark" alt="languages" /><br/>
@@ -152,7 +152,7 @@ An AI treasury agent whose proposals go through a five-rule policy engine and ar
 
 ---
 
-### 📊 GitHub
+### GitHub
 
 <p align="center">
   <picture>
